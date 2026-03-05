@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index-Aerosend</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+</head>
+<body>
+    <!-- ini untuk navbar -->
+    <nav class="navbar navbar-custom navbar-expand-lg" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="Asset/aerosend.png" alt="Logo" height="35" width="auto" class="logo">
+                AeroSend
+            </a>
+        
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#HowOrder">How to Order</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stats">Statistic</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                </ul>
+                <div class="d-flex gap-2  align-items-center">
+                    <a href="form.html" class="btn btn-cta btn-sm">Start Now!</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ini untuk carousel -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Asset/slide1.jpg" class="d-block w-100" alt="Slide 1">
+                <div class="carousel-overlay">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Deliver Packages Faster & Smarter</h5>
+                        <p>Autonomous drone delivery service with high precision, reaching your destination in just minutes.</p>
+                        <a href="form.html" class="btn btn-cta btn-sm">Get Started &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Asset/slide2.jpg" class="d-block w-100" alt="Slide 2">
+                <div class="carousel-overlay">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Contactless Last-Mile Delivery</h5>
+                        <p>Autonomous courier robots cover urban areas with maximum efficiency and zero carbon emissions.</p>
+                        <a href="form.html" class="btn btn-cta btn-sm">Try Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Asset/slide3.jpg" class="d-block w-100" alt="Slide 3">
+                <div class="carousel-overlay">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Track Your Package Anytime, Anywhere</h5>
+                        <p>Real-time GPS tracking, automatic notifications, and complete delivery reports.</p>
+                        <a href="form.html" class="btn btn-cta btn-sm">Track Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Bagian Jumbotron -->
+    <section class="cta-strip py-5">
+        <div class="container">
+            <div class="row align-items-center justify-content-between gy-3">
+                <div class="col-lg-7">
+                    <h3 class="display-6 fw-bold">Ready to Ship with Future Technology?</h3>
+                    <p class="fs-5">Make your first delivery at no extra cost.</p>
+                </div>
+                <div class="col-lg-auto">
+                    <a href="form.html" class="btn btn-cta btn-lg">Send Package Now!</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Features -->
+    <section class="py-5" id="features">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-semibold" style="font-size: 13px; letter-spacing: 2px;">
+                    <i class="bi bi-stars me-1"></i> Our Features
+                </p>
+                <h2 class="fw-bold">Featured <span>Highlights</span></h2>
+                <hr class="mx-auto" style="width: 60px; border-width: 2px; opacity: 1;">
+                <p class="text-secondary">
+                    The most complete autonomous delivery platform with AI technology, precision GPS, and modern drone/robot fleet.
+                </p>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h5 class="fw-bold">Smart Drone Fleet</h5>
+                        <p class="text-secondary">Autonomous drone fleet with up to 5 kg capacity, capable of flying in various weather conditions and avoiding obstacles automatically.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-3 rounded-3 h-100 border">
+                        <h5 class="fw-bold">Real-Time GPS Tracking</h5>
+                        <p class="text-secondary">Monitor your package location live with meter-level accuracy using GPS + predictive AI technology.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h5 class="fw-bold">Security & Guarantee</h5>
+                        <p class="text-secondary">Every delivery is protected with end-to-end encryption, automatic insurance, and biometric recipient verification.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 rounded-3 border">
+                        <h5 class="fw-bold">Ultra-Fast Delivery</h5>
+                        <p class="text-secondary">Estimated 15-45 minutes for a 10 km radius. No traffic, no delays due to human error.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h5 class="fw-bold">Automatic Notifications</h5>
+                        <p class="text-secondary">Receive delivery updates via push notification, SMS, and email — from pickup to delivery.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-3 rounded-3 h-100 border">
+                        <h5 class="fw-bold">Eco-Friendly</h5>
+                        <p class="text-secondary">100% electric-powered, zero carbon emissions. Contribute to a cleaner environment with every delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- how to order -->
+    <section class="py-5 order" id="HowOrder">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-semibold how-label">Simple Steps</p>
+                <h2 class="fw-bold">How To Order</h2>
+                <hr class="mx-auto how-divider">
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h2 class="fw-bold mb-3">1</h2>
+                        <h5 class="fw-bold">Fill in Your Details</h5>
+                        <p class="text-secondary">Enter your personal information and package details including type, weight, and destination address.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h2 class="fw-bold mb-3">2</h2>
+                        <h5 class="fw-bold">Drone Picks Up</h5>
+                        <p class="text-secondary">Our autonomous drone will come directly to your location to pick up the package.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 h-100 border">
+                        <h2 class="fw-bold mb-3">3</h2>
+                        <h5 class="fw-bold">Package Delivered Safely</h5>
+                        <p class="text-secondary">Your package will be delivered safely and on time to the recipient's address.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- bagian stats -->
+    <section class="py-5" id="stats">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-semibold small-label">By The Numbers</p>
+                <h2 class="fw-bold">Our Statistics</h2>
+                <hr class="mx-auto">
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-3 border">
+                        <h2 class="fw-bold">50K+</h2>
+                        <p class="text-secondary mb-0">Successful Deliveries</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-3 border">
+                        <h2 class="fw-bold">99.7%</h2>
+                        <p class="text-secondary mb-0">Accuracy Rate</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-3 border">
+                        <h2 class="fw-bold">32 min</h2>
+                        <p class="text-secondary mb-0">Average Delivery Time</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-3 border">
+                        <h2 class="fw-bold">25+</h2>
+                        <p class="text-secondary mb-0">Cities in Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian About Us -->
+    <footer id="about">
+        <div class="footer-main">
+            <div class="container py-5">
+                <div class="row g-5">
+
+                    <div class="col-lg-4">
+                        <a class="navbar-brand mb-3" href="#">
+                            <img src="Asset/aerosend.png" alt="Logo" height="35" width="auto" class="logo">
+                            AeroSend
+                        </a>
+                        <p class="footer-desc">We don't just deliver packages. We deliver the future, one flight at a time.</p>
+                        <div class="footer-socials d-flex gap-3 mt-3">
+                            <a href="https://www.instagram.com/vctrswrld/" target="_blank" class="footer-social-link"><i class="bi bi-instagram"></i></a>
+                            <a href="https://github.com/vektor-glitch" target="_blank" class="footer-social-link"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-6">
+                        <h6 class="footer-heading">Explore</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#HowOrder">How to Order</a></li>
+                            <li><a href="#stats">Statistics</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-2 col-6">
+                        <h6 class="footer-heading">Services</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Express Delivery</a></li>
+                            <li><a href="#">Same Day</a></li>
+                            <li><a href="#">Scheduled</a></li>
+                            <li><a href="#">Business</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <h6 class="footer-heading">Contact Us</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><i class="bi bi-geo-alt-fill me-2"></i>Jl. AeroSend, Bantul, Yogyakarta.</li>
+                            <li><i class="bi bi-envelope-fill me-2"></i>vctrs@aerosend.id</li>
+                            <li><i class="bi bi-telephone-fill me-2"></i>+628987153305</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center py-3">
+                <p class="mb-0 footer-copy">&copy; 2026 AeroSend. All rights reserved.</p>
+                <div class="d-flex gap-4">
+                    <a href="#" class="footer-bottom-link">Privacy Policy</a>
+                    <a href="#" class="footer-bottom-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            window.addEventListener('scroll', () => {
+                let matched = false;
+                sections.forEach(section => {
+                    const top = section.offsetTop - 80;
+                    const bottom = top + section.offsetHeight;
+                    const id = section.getAttribute('id');
+                    if (window.scrollY >= top && window.scrollY < bottom) {
+                        matched = true;
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+                if (!matched) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === '#') {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+    </script>
+</body>
+</html>
